@@ -1,0 +1,17 @@
+# Base patterns (will be shuffled into .gitignore as project evolves)
+.DS_Store
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv/
+dist/
+build/
+backlinks/
+notes/tmp/
+.pytest_cache/
+.coverage
+coverage.xml
+*.log
+tmp/
+
