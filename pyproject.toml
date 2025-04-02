@@ -1,0 +1,11 @@
+[project]
+name = "note-backlinks-lite"
+version = "0.0.1"
+description = "Lightweight CLI to build backlinks for Markdown notes"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+note-backlinks-lite = "note_backlinks_lite.cli:main"
+
