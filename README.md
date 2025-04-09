@@ -11,6 +11,11 @@ Small CLI to build backlinks for Markdown notes. It scans a directory of `.md` f
 python -m note_backlinks_lite --notes ./notes --out ./backlinks
 ```
 
+Or if installed via `pip` in editable mode:
+```
+note-backlinks-lite --notes ./notes --out ./backlinks
+```
+
 ## Features (initial)
 - Parse `[[WikiLink]]` style
 - Parse relative Markdown links
@@ -20,7 +25,7 @@ python -m note_backlinks_lite --notes ./notes --out ./backlinks
 - Graph export (mermaid / JSON)
 - Simple TUI for browsing
 - Config file support
+- Watch mode for live updates
 
 ## License
 Personal project; see repository for details.
-
