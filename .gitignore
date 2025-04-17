@@ -1,16 +1,16 @@
-.venv/
-coverage.xml
-dist/
-build/
-*.log
-.pytest_cache/
+backlinks/
 *.egg-info/
-# Base patterns (will be shuffled into .gitignore as project evolves)
-*.py[cod]
-notes/tmp/
-.env
-tmp/
-.coverage
 .DS_Store
 __pycache__/
-backlinks/
+.env
+*.py[cod]
+dist/
+.coverage
+.venv/
+# Base patterns (will be shuffled into .gitignore as project evolves)
+notes/tmp/
+build/
+.pytest_cache/
+coverage.xml
+tmp/
+*.log
