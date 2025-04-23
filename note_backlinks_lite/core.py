@@ -52,13 +52,13 @@ def build_backlinks(notes: Dict[str, Note]):
             "paths": {k: str(n.path) for k, n in notes.items()},}
 
 
-def write_outputs(graph, out_dir: str | Path):
+def write_outputs(graph, out_dir: str | Path, *, per_note: bool = True):
     out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
     (out / "backlinks.json").write_text(json.dumps(graph, indent=2, ensure_ascii=False), encoding="utf-8")
-    for key, refs in graph["backlinks"].items():
-        lines = [f"# Backlinks for {graph['titles'].get(key, key)}", ""]
-        for r in refs:
-            lines.append(f"- [[{graph['titles'].get(r, r)}]] ({graph['paths'].get(r, r)})")
-        (out / f"{key}.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
-
+    if per_note:
+        for key, refs in graph["backlinks"].items():
+            lines = [f"# Backlinks for {graph['titles'].get(key, key)}", ""]
+            for r in refs:
+                lines.append(f"- [[{graph['titles'].get(r, r)}]] ({graph['paths'].get(r, r)})")
+            (out / f"{key}.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
